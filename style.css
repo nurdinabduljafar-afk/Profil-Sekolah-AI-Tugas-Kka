@@ -1,0 +1,403 @@
+/* RESET & GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f8fafc;
+    color: #0f172a;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(135deg, #0b2b40 0%, #0a3b4e 100%);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.nav-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo i {
+    font-size: 2rem;
+    color: #facc15;
+}
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    padding: 0.5rem 0;
+    position: relative;
+}
+.nav-link:hover, .nav-link.active {
+    color: #facc15;
+}
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #facc15;
+    border-radius: 3px;
+}
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.5)), url('https://placehold.co/1920x800/1e3a5f/white?text=SMKN+1+BANJAR+CAMPUS');
+    background-size: cover;
+    background-position: center 40%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+.hero-content {
+    color: white;
+    max-width: 800px;
+    z-index: 2;
+    animation: fadeUp 1s ease;
+}
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    font-weight: 400;
+}
+.btn-primary {
+    background: #facc15;
+    color: #0f172a;
+    padding: 12px 28px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.btn-primary:hover {
+    background: #eab308;
+    transform: translateY(-3px);
+    gap: 16px;
+}
+.btn-submit {
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    justify-content: center;
+}
+/* Section */
+.section {
+    padding: 80px 20px;
+}
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+.bg-light {
+    background: #f1f5f9;
+}
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.section-header h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #0b2b40;
+}
+.underline {
+    width: 80px;
+    height: 4px;
+    background: #facc15;
+    margin: 0.8rem auto 1rem;
+    border-radius: 4px;
+}
+/* Profil Grid */
+.profil-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+}
+.profil-text {
+    flex: 1;
+    background: white;
+    padding: 2rem;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+.profil-text h3 {
+    margin: 1.5rem 0 0.8rem 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0f3b4f;
+}
+.profil-text p {
+    line-height: 1.6;
+    color: #334155;
+}
+.profil-image {
+    flex: 1;
+}
+.profil-image img {
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+}
+/* Program Keahlian */
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 2rem;
+}
+.program-card {
+    background: white;
+    padding: 2rem 1.5rem;
+    border-radius: 28px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 35px rgba(0,0,0,0.1);
+}
+.program-card i {
+    font-size: 3rem;
+    color: #facc15;
+    margin-bottom: 1rem;
+}
+.program-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+}
+/* Fasilitas */
+.fasilitas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+.fasilitas-item {
+    background: white;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+.fasilitas-item:hover {
+    transform: scale(1.02);
+}
+.fasilitas-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.fasilitas-caption {
+    padding: 1.2rem;
+}
+.fasilitas-caption h4 {
+    font-size: 1.2rem;
+}
+/* Kontak Grid */
+.kontak-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.info-kontak {
+    flex: 1;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 30px;
+}
+.info-card {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 0.8rem;
+    background: #f8fafc;
+    border-radius: 20px;
+}
+.info-card i {
+    font-size: 2rem;
+    color: #facc15;
+    width: 50px;
+    text-align: center;
+}
+.map-container {
+    flex: 1;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+    padding: 0.5rem;
+}
+.map-caption {
+    margin-top: 8px;
+    font-size: 0.8rem;
+    text-align: center;
+    color: #475569;
+}
+/* Form Kontak */
+.form-wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 40px;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.08);
+}
+.contact-form .form-group {
+    margin-bottom: 1.5rem;
+}
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1e293b;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 12px 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 30px;
+    font-family: 'Inter', sans-serif;
+    transition: 0.2s;
+}
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: #facc15;
+    box-shadow: 0 0 0 3px rgba(250,204,21,0.2);
+}
+.form-feedback {
+    margin-top: 1rem;
+    text-align: center;
+    font-weight: 600;
+}
+/* Footer */
+footer {
+    background: #0a2f3f;
+    color: white;
+    padding: 1.8rem;
+    text-align: center;
+}
+.social-icons {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+.social-icons a {
+    color: white;
+    background: #1e4a62;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+.social-icons a:hover {
+    background: #facc15;
+    color: #0f172a;
+}
+
+/* Animasi */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: linear-gradient(145deg, #0b2b40, #0e3e54);
+        width: 70%;
+        text-align: center;
+        transition: 0.3s;
+        padding: 2rem 0;
+        border-radius: 0 30px 30px 0;
+        gap: 1.8rem;
+        box-shadow: 5px 10px 20px rgba(0,0,0,0.2);
+    }
+    .nav-menu.active {
+        left: 0;
+    }
+    .hamburger {
+        display: block;
+    }
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+    .profil-grid {
+        flex-direction: column;
+    }
+    .kontak-grid {
+        flex-direction: column;
+    }
+}
+@media (max-width: 550px) {
+    .section {
+        padding: 50px 16px;
+    }
+    .form-wrapper {
+        padding: 1.5rem;
+    }
+    .program-card i {
+        font-size: 2.5rem;
+    }
+}

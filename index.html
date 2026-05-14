@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SMKN 1 Banjar - Profil Sekolah Unggulan</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGASI -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-school"></i> 
+                <span>SMKN 1 Banjar</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+                <li><a href="#profil" class="nav-link">Profil Sekolah</a></li>
+                <li><a href="#program" class="nav-link">Program Keahlian</a></li>
+                <li><a href="#fasilitas" class="nav-link">Fasilitas</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak & Lokasi</a></li>
+                <li><a href="#form-kontak" class="nav-link">Form Kontak</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO / BERANDA -->
+    <section id="beranda" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>SMK Negeri 1 Banjar</h1>
+            <p>Mencetak generasi unggul, berkarakter, dan siap bersaing global</p>
+            <a href="#profil" class="btn-primary">Jelajahi Sekolah <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- PROFIL SEKOLAH -->
+    <section id="profil" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Profil Sekolah</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="profil-grid">
+                <div class="profil-text">
+                    <h3><i class="fas fa-flag-checkered"></i> Sejarah</h3>
+                    <p>SMKN 1 Banjar berdiri sejak tahun 1995 sebagai wujud komitmen pemerintah dalam meningkatkan kualitas pendidikan vokasi di wilayah Banjar. Berawal dari kejuruan Teknik Mesin, kini berkembang menjadi 5 program keahlian unggulan yang telah melahirkan ribuan lulusan berkompeten.</p>
+                    <h3><i class="fas fa-bullseye"></i> Visi & Misi</h3>
+                    <p><strong>Visi:</strong> "Menjadi sekolah vokasi terdepan yang menghasilkan lulusan berkarakter, kompeten, inovatif serta berdaya saing global."</p>
+                    <p><strong>Misi:</strong> Menyelenggarakan pembelajaran berbasis industri, penguatan karakter, pengembangan sarana teknologi, dan kerjasama dengan dunia usaha.</p>
+                </div>
+                <div class="profil-image">
+                    <img src="https://placehold.co/600x400/2c3e50/ffffff?text=SMKN+1+BANJAR" alt="Gedung SMKN 1 Banjar">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAM KEAHLIAN -->
+    <section id="program" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Program Keahlian</h2>
+                <div class="underline"></div>
+                <p>Kompetensi kejuruan terbaik dengan kurikulum berbasis industri</p>
+            </div>
+            <div class="program-grid">
+                <div class="program-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>PPLG</h3>
+                    <p>Pengembangan perangkat lunak dan gim.</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-microchip"></i>
+                    <h3>DKV</h3>
+                    <p>Desain Komunikasi Visual.</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-car"></i>
+                    <h3>AKL</h3>
+                    <p>Akuntansi Dan Keuangan Lembaga.</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-drafting-compass"></i>
+                    <h3>PM</h3>
+                    <p>Pemasaran.</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-chalkboard-user"></i>
+                    <h3>TBS</h3>
+                    <p>Tata Busana.</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-chalkboard-user"></i>
+                    <h3>MPLB</h3>
+                    <p>Manajemen perkantoran dan layanan bisnis.</p>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-chalkboard-user"></i>
+                    <h3>BCF</h3>
+                    <p>Broadcasting dan Perfileman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FASILITAS -->
+    <section id="fasilitas" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Fasilitas Unggulan</h2>
+                <div class="underline"></div>
+                <p>Lingkungan belajar modern dan nyaman untuk mendukung prestasi</p>
+            </div>
+            <div class="fasilitas-grid">
+                <div class="fasilitas-item">
+                    <img src="https://placehold.co/400x300/2980b9/white?text=Lab.+RPL" alt="Lab Komputer">
+                    <div class="fasilitas-caption">
+                        <h4>Laboratorium Komputer Terbaru</h4>
+                        <p>Spesifikasi tinggi untuk coding & simulasi</p>
+                    </div>
+                </div>
+                <div class="fasilitas-item">
+                    <img src="https://placehold.co/400x300/e67e22/white?text=AULA" alt="Bengkel Otomotif">
+                    <div class="fasilitas-caption">
+                        <h4>AULA SMKN 1 BANJAR</h4>
+                        <p>Area rapat guru dan acara sekolah</p>
+                    </div>
+                </div>
+                <div class="fasilitas-item">
+                    <img src="https://placehold.co/400x300/27ae60/white?text=perpustakaan" alt="Perpustakaan Digital">
+                    <div class="fasilitas-caption">
+                        <h4>Perpustakaan Digital</h4>
+                        <p>Koleksi fisik & e-book, area diskusi nyaman</p>
+                    </div>
+                </div>
+                <div class="fasilitas-item">
+                    <img src="https://placehold.co/400x300/8e44ad/white?text=Lapangan+Olahraga" alt="Lapangan Olahraga">
+                    <div class="fasilitas-caption">
+                        <h4>Sarana Olahraga</h4>
+                        <p>Lapangan basket, futsal, dan volly</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK & LOKASI + FORM KONTAK (digabung aesthetic) -->
+    <section id="kontak" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kontak & Lokasi</h2>
+                <div class="underline"></div>
+                <p>Kunjungi atau hubungi kami untuk informasi lebih lanjut</p>
+            </div>
+            <div class="kontak-grid">
+                <div class="info-kontak">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Alamat</h4>
+                            <p>Jl. Raya Banjar No. 123, Kec. Banjar, Kota Banjar, Jawa Barat 46311</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>(0265) 7412345</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@smkn1banjar.sch.id</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-globe"></i>
+                        <div>
+                            <h4>Website</h4>
+                            <p>www.smkn1banjar.sch.id</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div id="map" style="height: 300px; width: 100%; border-radius: 20px; z-index: 0;"></div>
+                    <p class="map-caption"><i class="fas fa-location-dot"></i> Google Maps: SMKN 1 Banjar (Titik referensi)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM KONTAK -->
+    <section id="form-kontak" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Form Kontak</h2>
+                <div class="underline"></div>
+                <p>Kirim pesan, pertanyaan, atau saran untuk kami</p>
+            </div>
+            <div class="form-wrapper">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Nama Lengkap</label>
+                        <input type="text" id="fullname" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope"></i> Email</label>
+                        <input type="email" id="email" placeholder="email@contoh.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-phone"></i> No. Telepon</label>
+                        <input type="tel" id="phone" placeholder="08xxxxxxxxxx">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-comment-dots"></i> Pesan</label>
+                        <textarea id="message" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-submit"><i class="fas fa-paper-plane"></i> Kirim Pesan</button>
+                    <div id="formFeedback" class="form-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 SMKN 1 Banjar | Membangun Karakter & Kompetensi Masa Depan</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- JavaScript Eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
